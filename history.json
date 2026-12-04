@@ -2604,18 +2604,10 @@
   "KUL-CAN-2027-01-13": {
     "consecutive_failures": 0,
     "failure_alert_sent": false,
-    "last_checked": "2026-12-03T17:16:34.577868+00:00",
+    "last_checked": "2026-12-04T09:39:37.085383+00:00",
     "last_price": 753,
     "under_target": true,
     "price_log": [
-      {
-        "date": "2026-11-03T23:20:34.609633+00:00",
-        "price": 886
-      },
-      {
-        "date": "2026-11-04T06:15:28.709517+00:00",
-        "price": 886
-      },
       {
         "date": "2026-11-04T14:36:03.075397+00:00",
         "price": 886
@@ -2923,11 +2915,15 @@
       {
         "date": "2026-12-03T17:16:34.577868+00:00",
         "price": 753
+      },
+      {
+        "date": "2026-12-04T09:39:37.085383+00:00",
+        "price": 753
       }
     ]
   },
   "KUL-URC-2027-06-16": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alert_sent": false,
     "last_checked": "2026-12-02T15:05:31.095656+00:00",
     "last_price": 2289,
@@ -3080,7 +3076,7 @@
     ],
     "last_error_type": "no_data",
     "last_error": "Travelpayouts returned no fares (exact-date or monthly) for this route",
-    "last_error_at": "2026-12-03T17:16:34.577868+00:00",
+    "last_error_at": "2026-12-04T09:39:37.085383+00:00",
     "failing_since": "2026-12-03T17:16:34.577868+00:00"
   }
 }
