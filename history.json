@@ -3098,7 +3098,7 @@
   "KUL-URC-2027-08-31": {
     "consecutive_failures": 0,
     "failure_alert_sent": false,
-    "last_checked": "2026-12-16T17:10:59.731931+00:00",
+    "last_checked": "2026-12-17T00:01:31.516853+00:00",
     "last_price": 1922,
     "under_target": true,
     "price_log": [
@@ -3132,6 +3132,10 @@
       },
       {
         "date": "2026-12-16T17:10:59.731931+00:00",
+        "price": 1922
+      },
+      {
+        "date": "2026-12-17T00:01:31.516853+00:00",
         "price": 1922
       }
     ]
