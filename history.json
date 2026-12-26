@@ -3096,7 +3096,7 @@
     ]
   },
   "KUL-URC-2027-08-31": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 2,
     "failure_alert_sent": false,
     "last_checked": "2026-12-25T10:25:47.475558+00:00",
     "last_price": 1646,
@@ -3261,7 +3261,7 @@
     ],
     "last_error_type": "no_data",
     "last_error": "Travelpayouts returned no fares (exact-date or monthly) for this route",
-    "last_error_at": "2026-12-25T18:42:12.728991+00:00",
+    "last_error_at": "2026-12-26T01:08:59.611499+00:00",
     "failing_since": "2026-12-25T18:42:12.728991+00:00"
   }
 }
